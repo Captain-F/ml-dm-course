@@ -1,15 +1,14 @@
 ---
-title: "Schedule"
+title: 教学计划
 ---
 
-Example schedule:
+以下为六周示例教学安排。
 
-|     |                Morning              |          Afternoon                     |
-|:---:|:-----------------------------------:|:--------------------------------------:|
-|  L  | Intro + Data manipulation           | git / GitHub                           |
-|  M  | Generalised Linear Models           | Data visualisation                     |
-|  X  | Mixed models / GAM / Bayes          | Functional programming + Students work |
-|  J  | Multivariate analyses               | Reproducible workflows                 |
-|  V  | Using R as GIS + Students work      | Project presentations                  |
-
-
+| 周次 | 主题 | 课堂活动 |
+|:---|:---|:---|
+| 第 1 周 | 人工智能与公共部门 | 梳理一项政务服务流程，识别可辅助的环节。 |
+| 第 2 周 | 公共数据与数据治理 | 区分开放数据、个人信息与业务数据。 |
+| 第 3 周 | 生成式 AI 与政务服务 | 测试问答助手并设计人工转接流程。 |
+| 第 4 周 | 算法公平与问责 | 比较不同群体的服务结果，讨论申诉机制。 |
+| 第 5 周 | 公共部门 AI 项目评估 | 设定试点基线、效果指标与退出条件。 |
+| 第 6 周 | 课程项目展示 | 陈述试点方案并接受同学质询。 |
