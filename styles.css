@@ -12,12 +12,12 @@ h1, h2, h3, h4, h5, h6,
 }
 
 :root {
-  --nju-purple: #4d0099;
+  --course-nav-background: #880851;
 }
 
 nav#quarto-sidebar,
 nav.quarto-secondary-nav {
-  background-color: var(--nju-purple);
+  background-color: var(--course-nav-background);
 }
 
 #quarto-sidebar .sidebar-title,
