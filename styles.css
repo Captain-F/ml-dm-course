@@ -10,3 +10,34 @@ h1, h2, h3, h4, h5, h6,
 .quarto-secondary-nav {
   font-family: var(--course-font);
 }
+
+:root {
+  --nju-purple: #4d0099;
+}
+
+nav#quarto-sidebar,
+nav.quarto-secondary-nav {
+  background-color: var(--nju-purple);
+}
+
+#quarto-sidebar .sidebar-title,
+#quarto-sidebar .sidebar-link,
+nav.quarto-secondary-nav {
+  white-space: nowrap;
+}
+
+#quarto-sidebar .sidebar-title {
+  font-size: 1.125rem;
+}
+
+#quarto-sidebar .sidebar-title a,
+#quarto-sidebar .sidebar-link,
+nav.quarto-secondary-nav .quarto-btn-toggle,
+nav.quarto-secondary-nav .quarto-search-button {
+  color: #fff;
+}
+
+#quarto-sidebar .sidebar-link:is(.active, :hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
