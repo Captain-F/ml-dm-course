@@ -1,4 +1,4 @@
-# 人工智能与公共管理
+# [占位符]
 
 基于 [Pakillo 的 Quarto 课程网站模板](https://github.com/Pakillo/quarto-course-website-template)改编。
 
