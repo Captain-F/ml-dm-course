@@ -5,15 +5,11 @@ project:
 lang: zh
 
 website:
-  title: "[占位符]"
+  title: "机器学习与数据挖掘"
   sidebar:
     background: primary
     pinned: true
     align: center
-    tools:
-      - icon: github
-        href: https://github.com/Captain-F/ml-dm-course
-        text: GitHub
     style: docked
     contents:
       - href: index.qmd
